@@ -1,2 +1,0 @@
-# CharExample
-CharExample
